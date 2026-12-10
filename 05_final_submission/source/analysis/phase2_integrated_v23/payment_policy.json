@@ -1,0 +1,31 @@
+{
+  "version": "20261112_14items_allowance_separate",
+  "cbdc_prohibited_consumption_items": [
+    "public_education",
+    "vehicle_maintenance",
+    "housing",
+    "communication",
+    "public_transport"
+  ],
+  "cash_only_nonconsumption": [
+    "gifts",
+    "donations"
+  ],
+  "cash_only_mandatory": [
+    "national_pension",
+    "health_and_care",
+    "debt_payment"
+  ],
+  "allowance_treatment": "MERGE_THREE_HISTORY_ITEMS_AS_CHOSEN_CASH_ONLY_OUTFLOW_EXCLUDED_FROM_PRIMARY_CONSUMPTION",
+  "interpretation": "User-defined category-level restriction informed by coupons, not exact replication of Korean merchant rules",
+  "live_authorized": false,
+  "cash_only_separate_spending": [
+    "allowance"
+  ],
+  "primary_consumption_count": 14,
+  "allowance_historical_source_codes": [
+    "h262323",
+    "h262324",
+    "h262325"
+  ]
+}

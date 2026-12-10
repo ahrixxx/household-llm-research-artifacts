@@ -1,0 +1,115 @@
+"""Recover unsent requests; hold new unknown outcome unless explicitly authorized."""
+import json,hashlib,shutil,tempfile,inspect,argparse
+from pathlib import Path
+import phase2_main50_recovery9_20261201 as prior
+base=prior.base
+recovery=base.recovery;launch=base.launch;LIVE=base.LIVE;OUT=LIVE/'recovery10_20261201'
+
+from phase2_integrated_v53.store import clone
+import phase2_integrated_v53.engine as engine
+BASE_CALL=None
+PLAN_NS=dict(household='main020',condition='D0',repeat=0)
+PLAN_KEY='m003_p000';RETRY_KEY=PLAN_KEY+'_user_schema_retry2'
+def scoped_call(self,stage,key,month,payload):
+ if self.store.namespace==PLAN_NS and stage=='plan' and key==PLAN_KEY and month==3:
+  p=clone(payload)
+  p['format_feedback']=dict(original_response_id='response/'+PLAN_KEY+'_schema_retry1',raw_response=self.store.get('response',PLAN_KEY+'_schema_retry1')['data']['raw_text'],instruction='이 계획만 사용자가 승인한 추가 1회 형식 재응답이다. 앞선 응답 모두 필수 alternative_action을 누락했다. schedule과 별개인 alternative_action에 모든 필수 항목을 갖춘 전체 행동표를 포함하라. 대안의 소비·예금·ETF·결제 금액은 네가 판단한다. 시스템이 금액을 대신 채우지 않는다. 같은 가구·월·자료를 사용하며 추가 자동 재응답은 없다.')
+  value=self._call_once(stage,RETRY_KEY,month,p)
+  self.store.put('audit',key+'_response_origin',month,dict(final_response_id='response/'+RETRY_KEY,schema_reanswered=True))
+  self.store.put('audit',key+'_extra_schema_authorization',month,dict(original_response_ids=['response/'+PLAN_KEY,'response/'+PLAN_KEY+'_schema_retry1'],retry_response_id='response/'+RETRY_KEY,approval='User explicit reply 이 계획만 추가 1회 재응답 승인',maximum_extra_attempts=1))
+  return value
+ return BASE_CALL(self,stage,key,month,payload)
+
+def install():
+ global BASE_CALL
+ prior.install();BASE_CALL=engine.MonthlyEngine._call;engine.MonthlyEngine._call=scoped_call
+ report=json.loads((prior.OUT/'validation.json').read_text());auth=json.loads((prior.OUT/'retry_authorization.json').read_text())
+ rows=[x for x in report['pending'] if x['provider_key'] in auth['provider_keys']]
+ assert len(rows)==4 and auth['attempts_each']==1
+ for row in rows:
+  if not any(x['provider_key']==row['provider_key']for x in recovery.UNKNOWN):recovery.UNKNOWN.append(row)
+
+def pending():
+ b=json.loads((LIVE/'budget_cny.json').read_text());a=json.loads((launch.PREP/'authorization.json').read_text());rows=[]
+ for d in (LIVE/'records_prompt_v53_full_memory').iterdir():
+  ns=json.loads((d/'config/run.json').read_text())['namespace']
+  for q in (d/'request').glob('*.json'):
+   if (d/'response'/q.name).exists() or str(q.relative_to(LIVE)) in {r['request'] for r in recovery.UNKNOWN}:continue
+   j=json.loads(q.read_text());key=recovery.digest(dict(namespace=ns,request=j['data'],authorization=recovery.digest(a)))
+   sent=bool(list((LIVE/'provider_journal').glob('*/request/'+key+'.json')));assert sent==(key in b['requests'])
+   rows.append(dict(namespace=ns,request=str(q.relative_to(LIVE)),sha256=hashlib.sha256(q.read_bytes()).hexdigest(),provider_key=key,provider_present=sent,budget_present=key in b['requests']))
+ return sorted(rows,key=lambda x:x['request'])
+
+def install_hold():
+ source=inspect.getsource(launch.run.run_parallel)
+ old='     if control.stop.is_set():return'
+ assert source.count(old)==1
+ source=source.replace(old,"     if name=='main015_D1' and month>=2:continue\n"+old)
+ source=source.replace('blocked=dict(errors)',"blocked=dict(errors, **({'main015_D1':dict(month=2,error_type='HELD_UNKNOWN_PROVIDER_OUTCOME',message='Original request and reservation preserved; explicit retry approval pending')} if months>=2 else {}))")
+ source=source.replace("status='STOPPED' if errors or control.stop.is_set() else 'FINISHED';publish(status)","status='STOPPED' if errors or control.stop.is_set() else ('PARTIAL_FINISHED_UNKNOWN_HELD' if months>=2 else 'FINISHED');publish(status)")
+ source=source.replace('paths=progress[\'paths\'],blocked=errors',"paths=progress['paths'],blocked=progress['blocked']")
+ exec(compile(source,str(Path(__file__))+':held_scheduler','exec'),launch.run.__dict__)
+ return source
+
+def verify():
+ launch.verify_preparation();install();proof=pending();assert len(proof)==5 and sum(x['provider_present']for x in proof)==1
+ unknown=[x for x in proof if x['provider_present']][0];assert unknown['namespace']==dict(household='main015',condition='D1',repeat=0)
+ original={str(p.relative_to(LIVE)):hashlib.sha256(p.read_bytes()).hexdigest() for kind in ['execution','response'] for p in (LIVE/'records_prompt_v53_full_memory').glob('*/'+kind+'/*.json')}
+ with tempfile.TemporaryDirectory()as td:
+  root=Path(td);shutil.copytree(LIVE/'records_prompt_v53_full_memory',root/'records_prompt_v53_full_memory');ids={}
+  for d in (root/'records_prompt_v53_full_memory').iterdir():
+   j=json.loads((d/'config/run.json').read_text());ids[recovery.digest(j['namespace'])]=j['data']['model']
+  paths=launch.run.build_paths(root,lambda ns:base.NoCall(ids[recovery.digest(ns)]));count=0
+  for name,en,env in paths:
+   for rec in en.store.list('execution'):
+    m=rec['month'];state=env.initial_state()if m==1 else en.store.get('state',f'm{m-1:03d}_close')['data'];obs=env.observe(state,m);ex=rec['data'];z=env.preview(env.open_month(state,m,obs),obs,ex['requested_action'])
+    assert z['action']==ex['action']and z['closing_state']==ex['closing_state']and z['calculation']['liquid_asset_identity_residual_krw']==0
+    if en.store.get('event',f'm{m:03d}_complete') is not None:
+     assert en.step(obs)['status']=='COMPLETE';count+=1
+  for name,en,env in paths:
+   if name=='main020_D0':
+    try:en.step(env.observe(en.store.get('state','m002_close')['data'],3))
+    except engine.UnknownCallOutcome:pass
+    old=clone(en.store.get('request',PLAN_KEY+'_schema_retry1')['data']);new=clone(en.store.get('request',RETRY_KEY)['data'])
+    old['context'].pop('format_feedback');new['context'].pop('format_feedback');assert old==new,'ECONOMIC_INPUT_CHANGED'
+  cp=launch.run.checkpoint(paths);assert cp['audit_sha256']==json.loads((LIVE/'first_month_review.json').read_text())['audit_sha256']
+  for p,h in original.items():assert hashlib.sha256((root/p).read_bytes()).hexdigest()==h
+ # Scheduler test uses mock paths, never a provider.
+ from types import SimpleNamespace
+ class S:
+  def __init__(self,h):self.namespace={'household':h};self.months=[]
+  def list(self,k):return [{'id':f'm{m:03d}_complete'}for m in self.months]if k=='event'else list(self.months)
+  def get(self,*args):return {'data':{}}
+ class E:
+  def __init__(self,h):self.store=S(h)
+  def step(self,o):self.store.months.append(o);return {'status':'COMPLETE'}
+ env=SimpleNamespace(initial_state=lambda:{},observe=lambda state,m:m)
+ original_scheduler=launch.run.run_parallel;install_hold()
+ with tempfile.TemporaryDirectory()as td:
+  paths=[('main015_D1',E('main015'),env),('main001_B',E('main001'),env)]
+  assert launch.run.run_parallel(Path(td),paths,launch.run.DispatchControl(),months=4,workers=2)=='PARTIAL_FINISHED_UNKNOWN_HELD'
+  assert paths[0][1].store.months==[1]and paths[1][1].store.months==[1,2,3,4]
+ launch.run.run_parallel=original_scheduler
+ launch.run.atomic(OUT/'validation.json',dict(status='PASS_OFFLINE',cycles_replayed=count,preserved_execution_and_response_files=len(original),pending=proof,held_scheduler_mock_pass=True,first_month_hash_unchanged=True,paid_calls=0,runtime_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()))
+ print('PASS',count,'replayed, 4 unsent, 1 held unknown; mock hold scheduler PASS')
+
+def execute():
+ report=json.loads((OUT/'validation.json').read_text());assert report['status']=='PASS_OFFLINE';assert report['runtime_sha256']==hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+ launch.verify_preparation();install()
+ with launch.run.run_lock(LIVE):
+  if not (OUT/'applied.json').exists():
+   assert pending()==report['pending']
+   for row in report['pending']:
+    if row['provider_present']:continue
+    q=LIVE/row['request']
+    for f in [q,q.parent.parent/'failure'/q.name]:
+     if f.exists():
+      dst=OUT/'epoch'/f.relative_to(LIVE);dst.parent.mkdir(parents=True,exist_ok=True);shutil.move(str(f),str(dst))
+   for n in ['progress.json','summary.json','stopped.json']:shutil.copy2(LIVE/n,OUT/('before_'+n))
+   launch.run.atomic(OUT/'applied.json',dict(unsent_archived=4,unknown_preserved=1))
+ install_hold()
+ return launch.execute(4)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--verify',action='store_true');p.add_argument('--execute',action='store_true');a=p.parse_args()
+ if a.verify:verify()
+ elif a.execute:print(execute(),flush=True)

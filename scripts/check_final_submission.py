@@ -11,7 +11,7 @@ def main():
         if not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest()!=item['public_sha256']:
             failures.append('hash: '+item['public'])
     texts=list(BASE.rglob('*.md'))+list(BASE.rglob('*.py'))+list(BASE.rglob('*.json'))
-    texts += [ROOT/'README.md',ROOT/'EVIDENCE_INDEX.md',ROOT/'DATA_POLICY.md']
+    texts += [ROOT/'README.md',ROOT/'EVIDENCE_INDEX.md',ROOT/'DATA_POLICY.md',ROOT/'CODE_MAP.md']
     for p in texts:
         text=p.read_text()
         if p.suffix=='.py':ast.parse(text);python_count+=1
