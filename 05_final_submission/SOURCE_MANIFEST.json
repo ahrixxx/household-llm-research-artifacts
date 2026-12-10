@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-10",
+  "scope": "Selected public artifacts, not full runtime or private data",
+  "files": [
+    {
+      "source": "research/phase1a_final_three_analysis_2026_10_26.md",
+      "public": "05_final_submission/reports/phase1a_final_three_analysis_2026_10_26.md",
+      "source_sha256": "86548104aff2a6bbd6bea4d6a24011dba32c290bca3e67cb1596d787a8982072",
+      "public_sha256": "86548104aff2a6bbd6bea4d6a24011dba32c290bca3e67cb1596d787a8982072",
+      "modified": true
+    },
+    {
+      "source": "research/phase1b_hybrid_analysis_20261028.md",
+      "public": "05_final_submission/reports/phase1b_hybrid_analysis_20261028.md",
+      "source_sha256": "9198fddffc3cfc772dc3421c8155b7703edf3e0223ea567f76defa39505af6dc",
+      "public_sha256": "9198fddffc3cfc772dc3421c8155b7703edf3e0223ea567f76defa39505af6dc",
+      "modified": true
+    },
+    {
+      "source": "research/terra_b839_analysis_20261030.md",
+      "public": "05_final_submission/reports/terra_b839_analysis_20261030.md",
+      "source_sha256": "3810aa76189a91c4654910ffeab0d84de0a86307418ca88726a914f4e0cc2337",
+      "public_sha256": "3810aa76189a91c4654910ffeab0d84de0a86307418ca88726a914f4e0cc2337",
+      "modified": true
+    },
+    {
+      "source": "research/terra_repeat200_analysis_20261030.md",
+      "public": "05_final_submission/reports/terra_repeat200_analysis_20261030.md",
+      "source_sha256": "4a75e86a9f6d472de204213d509170b84389af895cf025489c38fc38c83f8a48",
+      "public_sha256": "4a75e86a9f6d472de204213d509170b84389af895cf025489c38fc38c83f8a48",
+      "modified": true
+    },
+    {
+      "source": "research/phase2_main50_scenario_report_integrated_20261210.md",
+      "public": "05_final_submission/reports/phase2_main50_scenario_report_integrated_20261210.md",
+      "source_sha256": "db31e70b514f0737cb9b90f08f79854dc9625c19e248901b02e875f58c86712a",
+      "public_sha256": "32ba986aa30f8a081dfb03829ecf2a10f52d5962b2f1da1515654b7b67a170c7",
+      "modified": true
+    },
+    {
+      "source": "research/phase2_main50_economic_environment_appendix_20261208.md",
+      "public": "05_final_submission/reports/phase2_main50_economic_environment_appendix_20261208.md",
+      "source_sha256": "8c7f776cd9e3ac5e1112b2ef366ba7e98cab468baf012acd8af0bd62de6d7e71",
+      "public_sha256": "8c7f776cd9e3ac5e1112b2ef366ba7e98cab468baf012acd8af0bd62de6d7e71",
+      "modified": true
+    },
+    {
+      "source": "research/phase2_main50_data_runtime_appendix_20261208.md",
+      "public": "05_final_submission/reports/phase2_main50_data_runtime_appendix_20261208.md",
+      "source_sha256": "3e54a7abf48a4972df686e7d8dc382dd64b4a31ed509574911c680587d062240",
+      "public_sha256": "deacdabbb56f7be98280127513557d8c8733f557511591ee0f873fdfc75331e0",
+      "modified": true
+    },
+    {
+      "source": "research/phase2_main50_final_consistency_20261208.md",
+      "public": "05_final_submission/reports/phase2_main50_final_consistency_20261208.md",
+      "source_sha256": "b67c8fa6c2fde5d5793dbeff32a829450416061ae8ed32b09374ee0d28f026e1",
+      "public_sha256": "b67c8fa6c2fde5d5793dbeff32a829450416061ae8ed32b09374ee0d28f026e1",
+      "modified": true
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/citations.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/citations.py",
+      "source_sha256": "af77ef88877fd90700422881a7e237bfcdf912c62bd0fd93d29b7a18dc9c3471",
+      "public_sha256": "af77ef88877fd90700422881a7e237bfcdf912c62bd0fd93d29b7a18dc9c3471",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/arithmetic.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/arithmetic.py",
+      "source_sha256": "9b26c9407cd93e31062c17775893b790a124d9a9343587b205466657ae8ace4b",
+      "public_sha256": "9b26c9407cd93e31062c17775893b790a124d9a9343587b205466657ae8ace4b",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/store.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/store.py",
+      "source_sha256": "4aa23b1dc43963a6cbe31ec6b04627e0c26dead74db22c81dda2152f66c7932f",
+      "public_sha256": "4aa23b1dc43963a6cbe31ec6b04627e0c26dead74db22c81dda2152f66c7932f",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/action_patch.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/action_patch.py",
+      "source_sha256": "a27eb706002514f60b0bfbc11aee889056847329aadc1a10f8b5a858f5a0d5ba",
+      "public_sha256": "a27eb706002514f60b0bfbc11aee889056847329aadc1a10f8b5a858f5a0d5ba",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/payment_policy.json",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/payment_policy.json",
+      "source_sha256": "e13e0dee6344bcf1c00299c41ec744fece5917a81e64c195b8045d3dda02bb96",
+      "public_sha256": "e13e0dee6344bcf1c00299c41ec744fece5917a81e64c195b8045d3dda02bb96",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/memory.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/memory.py",
+      "source_sha256": "3072a5f30df4874b46427b09b4272aba5b16bc95ba499784fd7f56eb8ee958fc",
+      "public_sha256": "3072a5f30df4874b46427b09b4272aba5b16bc95ba499784fd7f56eb8ee958fc",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/etf_product.json",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/etf_product.json",
+      "source_sha256": "45450fa9063cfdbfdc2ad88403e6dae0caf67d7ad1040851e251f28f55a4063b",
+      "public_sha256": "45450fa9063cfdbfdc2ad88403e6dae0caf67d7ad1040851e251f28f55a4063b",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/plan_feedback.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/plan_feedback.py",
+      "source_sha256": "373c41933bb2dcb7b539bff33a07f234f6290cf054815eaba0cc849f5c522a03",
+      "public_sha256": "373c41933bb2dcb7b539bff33a07f234f6290cf054815eaba0cc849f5c522a03",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/checks.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/checks.py",
+      "source_sha256": "aabf5279f71efb7cde9ea6dae90d82297e9a54d42623cd399d3075ea448b8d29",
+      "public_sha256": "aabf5279f71efb7cde9ea6dae90d82297e9a54d42623cd399d3075ea448b8d29",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/comprehension.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/comprehension.py",
+      "source_sha256": "b6fd53557f58d5f7b3f9904862795d314a7cdc16ff10889694d78d0ae0f3c004",
+      "public_sha256": "b6fd53557f58d5f7b3f9904862795d314a7cdc16ff10889694d78d0ae0f3c004",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/prompting.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/prompting.py",
+      "source_sha256": "759fa16055087f48cf4cc4d5691ac1ad6774f86953ac983742f131c154db2546",
+      "public_sha256": "759fa16055087f48cf4cc4d5691ac1ad6774f86953ac983742f131c154db2546",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/response_format.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/response_format.py",
+      "source_sha256": "71b94d0b98131ccfe9938125fe7e971ed816572d3df706434dc6bb0441966863",
+      "public_sha256": "71b94d0b98131ccfe9938125fe7e971ed816572d3df706434dc6bb0441966863",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/ledger.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/ledger.py",
+      "source_sha256": "dbb994cf33337c96bcc691d33c557c59d2892b099bfd56e94c3fddb70feabc13",
+      "public_sha256": "dbb994cf33337c96bcc691d33c557c59d2892b099bfd56e94c3fddb70feabc13",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/__init__.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/__init__.py",
+      "source_sha256": "0018e2909f695329fa64e5c2d0434921aaf02a451cd7bc9ce831e1d679f5ce59",
+      "public_sha256": "0018e2909f695329fa64e5c2d0434921aaf02a451cd7bc9ce831e1d679f5ce59",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/mandatory_payment.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/mandatory_payment.py",
+      "source_sha256": "b2a6bf57e46ece3bb0665b7fd4eee25c29d310a8f84a598d979d8c5c308f5bbf",
+      "public_sha256": "b2a6bf57e46ece3bb0665b7fd4eee25c29d310a8f84a598d979d8c5c308f5bbf",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/priority.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/priority.py",
+      "source_sha256": "42cb1ceb2f77ffa987a73a5a6fd23ca515efe16b5d55a15e3054bdc781928280",
+      "public_sha256": "42cb1ceb2f77ffa987a73a5a6fd23ca515efe16b5d55a15e3054bdc781928280",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/narrative.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/narrative.py",
+      "source_sha256": "c49fc93c7fc2954f54be2bbe1866e2326e99bbafca3c71f331b5ef1edf23e269",
+      "public_sha256": "c49fc93c7fc2954f54be2bbe1866e2326e99bbafca3c71f331b5ef1edf23e269",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/prompts.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/prompts.py",
+      "source_sha256": "dabbf3cba228614a26394a25911b0c0c5193162342d3d2af4c05bce8b911201d",
+      "public_sha256": "dabbf3cba228614a26394a25911b0c0c5193162342d3d2af4c05bce8b911201d",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/engine.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/engine.py",
+      "source_sha256": "d9e6b194f564cd4a806f957a51994f780e27d484b4f7802b6aa9dcf6e01737ba",
+      "public_sha256": "d9e6b194f564cd4a806f957a51994f780e27d484b4f7802b6aa9dcf6e01737ba",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/explanation.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/explanation.py",
+      "source_sha256": "dbab22b4c823b96c563680ed16aee6ace7b5a94b6adabad18b71ff4eb77ef8eb",
+      "public_sha256": "dbab22b4c823b96c563680ed16aee6ace7b5a94b6adabad18b71ff4eb77ef8eb",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/contracts.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/contracts.py",
+      "source_sha256": "a0f42fdc293a6ccaccc46517d334ca13c9452751c4b0413ab02f8440f1f5a4e8",
+      "public_sha256": "a0f42fdc293a6ccaccc46517d334ca13c9452751c4b0413ab02f8440f1f5a4e8",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/environment.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/environment.py",
+      "source_sha256": "1ca5188316fb9727b8a8304d43b34c80251bad6dc8d2c9958975a83dcdd4b0a4",
+      "public_sha256": "1ca5188316fb9727b8a8304d43b34c80251bad6dc8d2c9958975a83dcdd4b0a4",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/balances.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/balances.py",
+      "source_sha256": "0a166fbbb2d301653a0309d2b3602789064e7104ce020e54ca524d7b4f32a771",
+      "public_sha256": "0a166fbbb2d301653a0309d2b3602789064e7104ce020e54ca524d7b4f32a771",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/format_adapter.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/format_adapter.py",
+      "source_sha256": "6ca48e8b23ed3b32e2c9bdcb5397c577890cb8116aed8e9d07ba148fcaba8d9a",
+      "public_sha256": "6ca48e8b23ed3b32e2c9bdcb5397c577890cb8116aed8e9d07ba148fcaba8d9a",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/late_costs.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/late_costs.py",
+      "source_sha256": "74eedac50119719014f220d4ff044271c34106ddd67cc493396e70190cc36bbd",
+      "public_sha256": "74eedac50119719014f220d4ff044271c34106ddd67cc493396e70190cc36bbd",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/alternatives.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/alternatives.py",
+      "source_sha256": "3c3bdabdf809b085f05813bf5c2ab91667a4bc3519c61d0bca0393980113facf",
+      "public_sha256": "3c3bdabdf809b085f05813bf5c2ab91667a4bc3519c61d0bca0393980113facf",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_integrated_v53/fund_horizon.py",
+      "public": "05_final_submission/source/analysis/phase2_integrated_v53/fund_horizon.py",
+      "source_sha256": "ce94d29e8119b158f81387b3a712c1e18d358a76d41bb0d99e178ab298334900",
+      "public_sha256": "ce94d29e8119b158f81387b3a712c1e18d358a76d41bb0d99e178ab298334900",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_main50_sample_20261130.py",
+      "public": "05_final_submission/source/analysis/phase2_main50_sample_20261130.py",
+      "source_sha256": "3f108f3b04766f3e8903a3b527aac35c7c17c05bfe595faeadf4ee118e4236b3",
+      "public_sha256": "3f108f3b04766f3e8903a3b527aac35c7c17c05bfe595faeadf4ee118e4236b3",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_main50_completion_analysis_20261205.py",
+      "public": "05_final_submission/source/analysis/phase2_main50_completion_analysis_20261205.py",
+      "source_sha256": "b51b878e87d8166a696387b8665878068eb8dce139cf2aacd0e3f96a99cd7d9a",
+      "public_sha256": "b51b878e87d8166a696387b8665878068eb8dce139cf2aacd0e3f96a99cd7d9a",
+      "modified": false
+    },
+    {
+      "source": "analysis/phase2_main50_final_consistency_20261208.py",
+      "public": "05_final_submission/source/analysis/phase2_main50_final_consistency_20261208.py",
+      "source_sha256": "d7d71def8424a90bcf8e1492088b3161320d523f20a62d00e7bd413beee4a52a",
+      "public_sha256": "d7d71def8424a90bcf8e1492088b3161320d523f20a62d00e7bd413beee4a52a",
+      "modified": false
+    },
+    {
+      "source": "code/phase1_inputs/analyze_phase1a_final_three_20261026.py",
+      "public": "05_final_submission/source/code/phase1_inputs/analyze_phase1a_final_three_20261026.py",
+      "source_sha256": "6e71d7ca0d073e2006d3532366930b2222181e7694b9fa3fdf3e66224ae8bba2",
+      "public_sha256": "6e71d7ca0d073e2006d3532366930b2222181e7694b9fa3fdf3e66224ae8bba2",
+      "modified": false
+    },
+    {
+      "source": "code/phase1_inputs/analyze_b839_hybrid_20261028.py",
+      "public": "05_final_submission/source/code/phase1_inputs/analyze_b839_hybrid_20261028.py",
+      "source_sha256": "0ccdde0030a8e3c50ea6ee4c9f837937fdcb1d2fd39b8b46ac0505c5a458a882",
+      "public_sha256": "0ccdde0030a8e3c50ea6ee4c9f837937fdcb1d2fd39b8b46ac0505c5a458a882",
+      "modified": false
+    },
+    {
+      "source": "outputs/phase2_main50_paper_figures_v2_20261208/figure1_consumption_distribution.png",
+      "public": "05_final_submission/figures/figure1_consumption_distribution.png",
+      "source_sha256": "80f02223c8d088a44695ebffa95cfc992cf441ac0608c439fa95e361926f85e2",
+      "public_sha256": "80f02223c8d088a44695ebffa95cfc992cf441ac0608c439fa95e361926f85e2",
+      "modified": false
+    },
+    {
+      "source": "outputs/phase2_main50_paper_figures_v2_20261208/figure2_paired_differences.png",
+      "public": "05_final_submission/figures/figure2_paired_differences.png",
+      "source_sha256": "20cde02f364f8682e8e12513d5b62cac725969ee609c24d36c17ab02af81c922",
+      "public_sha256": "20cde02f364f8682e8e12513d5b62cac725969ee609c24d36c17ab02af81c922",
+      "modified": false
+    },
+    {
+      "source": "outputs/phase2_main50_paper_figures_v2_20261208/figure3_time_paths.png",
+      "public": "05_final_submission/figures/figure3_time_paths.png",
+      "source_sha256": "aa62d23e83253009450b23fca562d6b06befdd355fb71313c727da55456285e0",
+      "public_sha256": "aa62d23e83253009450b23fca562d6b06befdd355fb71313c727da55456285e0",
+      "modified": false
+    },
+    {
+      "source": "outputs/phase2_google_docs_final_20261210/google_with_toc_verified.pdf",
+      "public": "05_final_submission/reports/scenario_comparison_report.pdf",
+      "source_sha256": "b738d174f73989951cc1694d63e23e48bea18245dcd1b6715cb711f23f603bec",
+      "public_sha256": "b738d174f73989951cc1694d63e23e48bea18245dcd1b6715cb711f23f603bec",
+      "modified": false
+    }
+  ]
+}

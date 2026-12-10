@@ -1,10 +1,11 @@
-# 산출물별 파일 목록
+# 최종보고서 6. 도전과제 산출물 증빙
 
-중간보고서 5.1의 산출물 목록과 6번 증빙에 해당하는 파일입니다. 각 항목에서 설명 문서, 사용 코드, 결과를 찾아볼 수 있습니다.
-
-| 번호 | 산출물 | 주요 파일 | 진행 상태 |
+| 증빙 | 실제 산출물 | 링크 | 넣을 화면 |
 |---|---|---|---|
-| 1 | [가구 실험자료 구축](01_data_pipeline/README.md) | [1-A 자료 구성](reference_source/code/build_phase1a_cases_v1.py), [1-B 자료 구성](reference_source/code/build_phase1b_cases_v1.py) | 가구자료·개발용 표본 구축 완료, 본실험용 최종 표본 배정 중 |
-| 2 | [LLM 소비 재현 실험 및 평가](02_experiments/README.md) | [개선 과정과 사용 파일](02_experiments/RESULT_LINKS.md), [프롬프트·평가 코드](reference_source/code/phase1_inputs) | 개발 실험 및 기준선 비교 완료 |
-| 3 | [개발 실험 결과 및 오류 분석](03_results/README.md) | [결과표](03_results/TABLES.md), [기준선 비교](03_results/figures/baseline_comparison.png), [CatBoost 보조 실험](03_results/figures/catboost_assisted.png) | 개발 결과 정리, 본실험 준비 |
-| 4 | [월별 시뮬레이션 기초 구현](04_policy_simulation/README.md) | [엔진 코드](code/phase2_monthly/README.md), [합성 실행 예시](04_policy_simulation/EXECUTION_EXAMPLE.md), [검사 결과](VALIDATION.md) | 기초 구현 완료, 최신 정책조건 연결 및 실제 LLM 예비 실행 준비 |
+| 최종 ❶ | 가구자료 구축 코드·변수 명세 | [자료 명세](05_final_submission/reports/phase2_main50_data_runtime_appendix_20261208.md), [1차 구축 코드](01_data_pipeline/README.md) | 원변수–소비항목 매핑과 표본 구성. 가구별 실제 값은 제외 |
+| 최종 ❷ | 1차 소비 재현 실험·평가 코드와 결과 | [1-A 결과](05_final_submission/reports/phase1a_final_three_analysis_2026_10_26.md), [1-B 결과](05_final_submission/reports/phase1b_hybrid_analysis_20261028.md), [평가 코드](05_final_submission/source/code/phase1_inputs) | 공통 표본·단위가 보이는 성능표, 반복·항목별 오차 표 |
+| 최종 ❸ | 월별 시뮬레이션 및 검증 코드 | [최종 코어 발췌](05_final_submission/source/analysis/phase2_integrated_v53), [검증 기록](05_final_submission/reports/phase2_main50_final_consistency_20261208.md) | 시간순 처리 코드, 수치 검증의 범위와 결과 |
+| 최종 ❹ | 시나리오 비교분석 보고서 | [PDF](05_final_submission/reports/scenario_comparison_report.pdf), [시간경로 그림](05_final_submission/figures/figure3_time_paths.png) | 표지와 결과표·그림이 있는 본문 페이지 |
+| 과정 ❶ | 연구 설계·개선·검증 기록 | [개선 기록](02_experiments/RESULT_LINKS.md), [최종 경제환경](05_final_submission/reports/phase2_main50_economic_environment_appendix_20261208.md) | 개선 전후 판단과 검증 범위가 나타나는 화면 |
+
+증빙 캡션에는 산출물명·무엇을 확인할 수 있는지·개발 또는 최종 여부를 적는다. 스크린샷만 제출하기보다 위 링크와 보고서 PDF를 함께 제공한다. 실제 가구 입력·원응답·식별자·API 키·개인 실행 화면은 넣지 않는다. 1차 독립보고서를 별도로 제작할 필요는 없다.
