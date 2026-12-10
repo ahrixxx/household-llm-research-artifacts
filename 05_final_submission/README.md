@@ -8,6 +8,7 @@
 | 1차 소비 재현 실험·평가 | [1-A 최종 3회 분석](reports/phase1a_final_three_analysis_2026_10_26.md), [1-B 기본·혼합 비교](reports/phase1b_hybrid_analysis_20261028.md), [공급자 공통표본 비교](reports/terra_b839_analysis_20261030.md), [반복 안정성](reports/terra_repeat200_analysis_20261030.md) | 분석 표본·단위가 포함된 성능표와 보조지표 |
 | 월별 시뮬레이션·검증 코드 | [최종 코어·연결 모듈](source/analysis/phase2_integrated_v53), [경제환경 명세](reports/phase2_main50_economic_environment_appendix_20261208.md), [수치 대조 기록](reports/phase2_main50_final_consistency_20261208.md) | 계획·집행·반성 연결 코드와 검증 범위·판정 |
 | 시나리오 비교분석 보고서 | [제출용 PDF](reports/scenario_comparison_report.pdf), [통합 본문](reports/phase2_main50_scenario_report_integrated_20261210.md), [그림](figures) | PDF 표지와 조건별 결과표·시간 경로 그림 |
+| 정책적 시사점 보고서 | [제출용 PDF](reports/policy_implications_report.pdf) | 소비·금융자산 차이, 가구별 반응 및 지급금 사용률과 성과의 구분에 관한 세 가지 결론 |
 | 연구 설계·개선 과정 | 기존 [실험 개선 기록](../02_experiments/RESULT_LINKS.md)과 위 최종 검증 기록 | 개선 시도 및 결과의 변화가 드러나는 기록 |
 
 1차 결과를 별도의 신규 독립보고서로 만들지 않고 기존 평가 결과·코드를 증빙으로 제공한다. 보고서 PDF에는 참고문헌과 목차·페이지 번호가 포함되어 있다. 통합 Markdown은 내용 열람용이며 PDF와 편집·각주 형식이 다르다.
