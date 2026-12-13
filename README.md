@@ -4,6 +4,8 @@
 
 ## 최종 제출 자료
 
+[⑥ UBI Lab · 인터랙티브 웹 대시보드와 실행 안내](dashboard/README.md)
+
 **[최종 산출물·파일 목록](05_final_submission/README.md)** · **[시나리오 비교분석 보고서 PDF](05_final_submission/reports/scenario_comparison_report.pdf)** · **[산출물 증빙 안내](EVIDENCE_INDEX.md)**
 
 - 1차: 일반 가구와 퇴직 관련 가구의 소비 재현, 통계·기계학습 기준모형 및 혼합형 비교, 공급자 비교와 반복 안정성 분석.
@@ -20,4 +22,4 @@
 
 [공개 정책](DATA_POLICY.md) · [연구 소스의 의존성·한계](05_final_submission/source/README.md) · [최종 공개 점검](05_final_submission/PUBLICATION_CHECK.md)
 
-개별 가구자료와 원응답은 공개하지 않는다. 공개 소스만으로 최종 실험 전체를 독립 재실행할 수는 없다. 별도 오픈소스 라이선스는 부여하지 않았으며 외부 자료의 권리는 원저작자와 제공기관에 있다.
+대시보드에는 실험용 번호별 모의실험 결과와 LLM 판단 기록을 수록했다. 원자료와 전체 요청·응답 로그는 제외했다. 공개 소스만으로 최종 실험 전체를 독립 재실행할 수는 없다. 별도 오픈소스 라이선스는 부여하지 않았으며 외부 자료의 권리는 원저작자와 제공기관에 있다.
