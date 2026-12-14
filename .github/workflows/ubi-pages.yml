@@ -1,0 +1,44 @@
+name: Publish UBI Lab
+on:
+  push:
+    branches: [main]
+    paths: ['dashboard/index.html', '.github/workflows/ubi-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ubi-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Prepare standalone dashboard
+        run: |
+          mkdir site
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path('dashboard/index.html').read_text()
+          html = re.sub(r'https://github.com/ahrixxx/UBI_simulation/blob/[^"]+\.md', 'https://github.com/ahrixxx/household-llm-research-artifacts/blob/main/05_final_submission/reports/scenario_comparison_report.pdf', html)
+          html = html.replace('가구별 기록이 포함된 로컬 연구용 파일입니다.', '가구 번호는 실험용이며 판단 기록은 LLM이 생성한 모의실험 설명입니다.')
+          Path('site/index.html').write_text(html)
+          PY
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v5
