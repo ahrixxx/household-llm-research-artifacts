@@ -6,6 +6,8 @@
 
 [⑥ UBI Lab · 인터랙티브 웹 대시보드와 실행 안내](dashboard/README.md)
 
+[50가구 연구자료 및 변수 설명](05_final_submission/households/) · 가구 재정 여건, 실험 입력, 월별 집행, 판단 기록과 진단
+
 **[최종 산출물·파일 목록](05_final_submission/README.md)** · **[시나리오 비교분석 보고서 PDF](05_final_submission/reports/scenario_comparison_report.pdf)** · **[산출물 증빙 안내](EVIDENCE_INDEX.md)**
 
 - 1차: 일반 가구와 퇴직 관련 가구의 소비 재현, 통계·기계학습 기준모형 및 혼합형 비교, 공급자 비교와 반복 안정성 분석.

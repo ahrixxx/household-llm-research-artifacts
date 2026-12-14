@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UBI Lab · 연구 질문</title>
+<style>STYLECSS</style>
+<main>
+<header><div class="research"><small lang="ko"><b lang="en">UBI LAB</b><span id="scenario"></span></small><h1><span id="prompt" aria-hidden="true"></span><select lang="ko" id="question" aria-label="연구 질문 선택"><option value="both">생활비를 더 쓰고 금융자산이 덜 남은 가구는 몇 %일까?</option><option value="spend">생활비를 더 쓴 가구는 몇 %일까?</option><option value="assets">금융자산이 더 많이 남은 가구는 몇 %일까?</option><option value="arrears">미납액이 더 많아진 가구는 몇 %일까?</option></select></h1></div><div class="row"><button id="filterTitle" onclick="panel('filter')">가구 필터</button><button onclick="panel('method')">연구 방법</button></div></header>
+<div class="tools"><div id="policies"></div><button id="more" onclick="panel('analysis')">네 정책 비교 ↗</button></div>
+<div class="grid">
+<article id="chart"><div class="row spread"><b id="compareLabel">가구별 차이</b><small>단위 만 원</small></div>
+<small>↑ 월말 금융자산 차이</small>
+<div id="plane"><div id="axes"></div><svg id="trail" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 100 100"></svg><div id="points"></div><span id="tip" hidden></span></div>
+<small class="x">월평균 실질 생활소비 차이 →</small></article>
+<article id="side"><div class="row spread"><select id="which" aria-label="가구 선택"></select><small id="asof"></small></div><div id="summary"></div><div id="stats"></div><div id="extra"></div></article></div>
+<div class="timeline"><button id="play">▶ 재생</button><input type="range" min="1" max="24" value="24" id="time" aria-label="비교 시점"><output id="month"></output></div>
+</main>
+
+<dialog id="filter"><div class="row spread top"><b>가구 필터</b><button onclick="this.closest('dialog').close()">닫기 ×</button></div><div id="filters"></div><p id="sample"></p></dialog><dialog id="method"><div class="row spread top"><b>연구 방법</b><button onclick="this.closest('dialog').close()">닫기 ×</button></div><p>주 소득원이 실직한 뒤 같은 50가구에 네 가지 지급 방식을 적용해 24개월간 비교했습니다.</p><p>한국노동패널을 바탕으로 초기 투자자산이 없는 후보 590가구 중 지식노동자 중심 50가구를 선정했습니다.  주 소득원의 재취업과 신규 차입은 없다고 가정합니다. ETF 거래는 허용합니다.</p>
+<p>성인 100만 원, 미성년 50만 원을 합산한 뒤 111.59 / 120.73을 곱해 원 단위로 반올림한 금액을 매달 지급합니다. 현금과 두 CBDC의 가구별 지급액은 같습니다. 두 CBDC 모두 공교육비·주거비·통신비·대중교통비·차량유지비 등에 사용할 수 없습니다. 만료형은 지급월 포함 세 번째 달 말에 만료됩니다.</p>
+<p>생활소비는 당월 월세를 포함하고 용돈·경조사·기부는 제외합니다. 금융자산은 현금·예금·ETF의 합이며 CBDC는 제외하고 부채를 차감하지 않습니다. 예금 3개월 기준은 과거 12개 항목 소비 기준입니다. KDI AI 노출도는 대표 매칭 기준으로 분류했습니다.</p>
+<p>LLM이 행동을 선택하고 시스템이 거래를 계산한 조건별 1회 시뮬레이션입니다. 소집단 차이는 탐색적이며 인과효과나 전국 추정치로 해석할 수 없습니다.</p>
+<a href="https://github.com/ahrixxx/household-llm-research-artifacts/blob/main/05_final_submission/reports/scenario_comparison_report.pdf" target="_blank" rel="noopener">연구 보고서 ↗</a><p>가구 번호는 실험용 번호이며 판단 기록은 LLM이 생성한 모의실험 설명입니다.</p></dialog><dialog id="analysis"><div class="row spread top"><b>정책별 결과</b><button onclick="this.closest('dialog').close()">닫기 ×</button></div><div id="results"></div><div id="flows"></div></dialog>
+<dialog id="detail"></dialog>
+<script>const households=DATAJSON;
+APPJS</script></html>

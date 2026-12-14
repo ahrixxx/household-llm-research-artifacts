@@ -1,0 +1,19 @@
+본실험 50가구 연구자료
+
+대시보드 01은 main001에 해당한다. main001_C는 해당 가구의 현금 지급 조건이다. month는 실직 후 1~24개월이다. B는 무지급, C는 현금, D0는 사용기한이 없는 CBDC, D1은 만료형 CBDC다.
+
+01  가구별 비교표
+income_share는 실직자의 소득 기여 비율(0~1), remaining_income은 실직 후 남은 월 정기 순소득, initial_assets는 초기 유동자산이다. past_consumption_2023price는 2022년 월평균 소비를 2023년 가격으로 환산한 값이다. real_monthly_payment는 지급 조건에서 받은 실질 월평균 지급액이다. payment_to_past_pct는 과거 소비 대비 지급액 비율(%)이다.
+B_m4_vs_past_pct는 첫 4개월 월평균 실질소비의 과거 대비 증감률이다. 다른 조건과 기간도 같은 방식이다. C_consumption 등은 24개월 실질 월평균 소비다. D1-C_monthly_won은 D1에서 C를 뺀 월평균 차액이다. past_pp는 과거 소비 대비 비율 차이(%p), payment_pct는 무지급 대비 추가소비를 지급액으로 나눈 비율(%)이다.
+
+02  각 가구에 실제 제공한 공통 입력
+observed는 가구 구성과 직업, 과거 지출, 소득, 자산 및 상환 자료다. scenario는 실직과 재취업 등 시뮬레이션 가정이다. 가구원 개별 정보와 입직 연월은 생략했다. 연간 금액은 annual로 표시한다.
+
+03  월별 집행표
+금액은 원 단위다. real_은 2023년 가격이며 나머지 금액은 명목액이다. consumption은 현금 결제와 CBDC 결제를 합한 소비, item_은 항목별 소비다. payment는 지급액, cbdc_expired는 만료액이다. deposit_in과 deposit_out은 예금 입출금, buy와 sell은 ETF 거래액, units는 수량이다. financial_assets_end는 월말 현금·예금·ETF의 합계이며 arrears_end는 월말 미납액이다.
+
+04  모형이 기록한 계획 이유와 선택 설명, 자산 판단, 반성
+path와 month로 집행표에 연결한다. null은 해당 기록이 없는 경우다. 모형 설명은 실제 가구의 진술이 아니다. 금액은 집행표를 기준으로 확인한다.
+
+05  분석에서 따로 기록한 진단
+진단 건수는 집행 오류 건수와 다르다. choice_execution_match는 선택과 집행의 일치 여부다.

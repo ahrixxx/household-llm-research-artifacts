@@ -1,0 +1,3352 @@
+{
+  "main001": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 12000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 99000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 200000,
+          "daily_necessities": 100000,
+          "dining_out": 50000,
+          "durables": 300000,
+          "food": 400000,
+          "healthcare": 10000,
+          "housing": 100000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 400000,
+          "vehicle_maintenance": 500000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 99000000,
+      "target_occupation": {
+        "group": "engineering",
+        "ksco7": "234"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main002": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 50000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 82000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 400000
+        },
+        "consumption_krw": {
+          "clothing": 200000,
+          "communication": 120000,
+          "daily_necessities": 50000,
+          "dining_out": 300000,
+          "durables": 30000,
+          "food": 700000,
+          "healthcare": 50000,
+          "housing": 900000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 100000,
+          "recreation": 350000,
+          "vehicle_maintenance": 600000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 400000,
+          "donations": 10000,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5602409638554217,
+      "target_labor_annual_krw": 46500000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "254"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main003": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 25000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 74000000,
+      "debt_monthly_payment_krw": 400000,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 0
+        },
+        "consumption_krw": {
+          "clothing": 200000,
+          "communication": 150000,
+          "daily_necessities": 100000,
+          "dining_out": 400000,
+          "durables": 0,
+          "food": 700000,
+          "healthcare": 0,
+          "housing": 150000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 100000,
+          "recreation": 100000,
+          "vehicle_maintenance": 150000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 0,
+          "donations": 0,
+          "gifts": 200000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.6081081081081081,
+      "target_labor_annual_krw": 45000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main004": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 20000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 80000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 100000,
+          "2325": 400000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 200000,
+          "daily_necessities": 100000,
+          "dining_out": 200000,
+          "durables": 0,
+          "food": 1000000,
+          "healthcare": 100000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 600000,
+          "public_education": 50000,
+          "public_transport": 200000,
+          "recreation": 0,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 80000000,
+      "target_occupation": {
+        "group": "ICT",
+        "ksco7": "222"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main005": {
+    "observed": {
+      "adults": 3,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 42000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 500000,
+          "2325": 100000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 200000,
+          "daily_necessities": 100000,
+          "dining_out": 150000,
+          "durables": 50000,
+          "food": 1000000,
+          "healthcare": 100000,
+          "housing": 200000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 100000,
+          "recreation": 200000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 600000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 42000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "311"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main006": {
+    "observed": {
+      "adults": 3,
+      "assets": {
+        "deposit_krw": 30000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 72000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 300000,
+          "2325": 1000000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 250000,
+          "daily_necessities": 100000,
+          "dining_out": 0,
+          "durables": 0,
+          "food": 600000,
+          "healthcare": 50000,
+          "housing": 400000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 580000,
+          "public_transport": 200000,
+          "recreation": 500000,
+          "vehicle_maintenance": 400000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 1300000,
+          "donations": 0,
+          "gifts": 200000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5,
+      "target_labor_annual_krw": 36000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "273"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main007": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 5000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 75600000,
+      "debt_monthly_payment_krw": 1000000,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 200000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 100000,
+          "daily_necessities": 50000,
+          "dining_out": 200000,
+          "durables": 40000,
+          "food": 400000,
+          "healthcare": 20000,
+          "housing": 900000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 50000,
+          "recreation": 50000,
+          "vehicle_maintenance": 150000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5238095238095238,
+      "target_labor_annual_krw": 39600000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main008": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 15000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 64500000,
+      "debt_monthly_payment_krw": 1000000,
+      "minors": 3,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 100000,
+          "2325": 200000
+        },
+        "consumption_krw": {
+          "clothing": 150000,
+          "communication": 180000,
+          "daily_necessities": 50000,
+          "dining_out": 500000,
+          "durables": 50000,
+          "food": 1000000,
+          "healthcare": 50000,
+          "housing": 220000,
+          "other_living": 0,
+          "private_education": 500000,
+          "public_education": 100000,
+          "public_transport": 150000,
+          "recreation": 100000,
+          "vehicle_maintenance": 1000000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 300000,
+          "donations": 10000,
+          "gifts": 30000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 64500000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main009": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 300000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 58000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 150000,
+          "communication": 70000,
+          "daily_necessities": 50000,
+          "dining_out": 300000,
+          "durables": 0,
+          "food": 200000,
+          "healthcare": 0,
+          "housing": 100000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 300000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 58000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main010": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 500000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 151200000,
+      "debt_monthly_payment_krw": 1000000,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 50000,
+          "2325": 1000000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 150000,
+          "daily_necessities": 50000,
+          "dining_out": 0,
+          "durables": 0,
+          "food": 500000,
+          "healthcare": 30000,
+          "housing": 250000,
+          "other_living": 0,
+          "private_education": 500000,
+          "public_education": 0,
+          "public_transport": 150000,
+          "recreation": 400000,
+          "vehicle_maintenance": 400000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 1050000,
+          "donations": 10000,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5,
+      "target_labor_annual_krw": 75600000,
+      "target_occupation": {
+        "group": "engineering",
+        "ksco7": "231"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main011": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 65700000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 200000,
+          "2325": 150000
+        },
+        "consumption_krw": {
+          "clothing": 0,
+          "communication": 300000,
+          "daily_necessities": 30000,
+          "dining_out": 1000000,
+          "durables": 0,
+          "food": 300000,
+          "healthcare": 0,
+          "housing": 500000,
+          "other_living": 0,
+          "private_education": 700000,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 20000,
+          "vehicle_maintenance": 400000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 350000,
+          "donations": 0,
+          "gifts": 20000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.745814307458143,
+      "target_labor_annual_krw": 49000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "311"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main012": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 60000000,
+      "debt_monthly_payment_krw": 800000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 100000,
+          "2325": 300000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 250000,
+          "daily_necessities": 100000,
+          "dining_out": 200000,
+          "durables": 0,
+          "food": 500000,
+          "healthcare": 100000,
+          "housing": 250000,
+          "other_living": 0,
+          "private_education": 1300000,
+          "public_education": 150000,
+          "public_transport": 30000,
+          "recreation": 100000,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 400000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.9933774834437086,
+      "target_labor_annual_krw": 60000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main013": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 5000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 36000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 20000,
+          "communication": 60000,
+          "daily_necessities": 30000,
+          "dining_out": 100000,
+          "durables": 0,
+          "food": 200000,
+          "healthcare": 20000,
+          "housing": 100000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 80000,
+          "recreation": 20000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 0,
+          "gifts": 20000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 36000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main014": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 5000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 156000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 200000,
+          "communication": 200000,
+          "daily_necessities": 50000,
+          "dining_out": 500000,
+          "durables": 0,
+          "food": 700000,
+          "healthcare": 20000,
+          "housing": 200000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 120000,
+          "recreation": 300000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 20000,
+          "gifts": 400000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.6089743589743589,
+      "target_labor_annual_krw": 95000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "271"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main015": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 30000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 55000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 3,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 40000,
+          "2325": 100000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 200000,
+          "daily_necessities": 100000,
+          "dining_out": 600000,
+          "durables": 0,
+          "food": 1000000,
+          "healthcare": 70000,
+          "housing": 180000,
+          "other_living": 0,
+          "private_education": 400000,
+          "public_education": 10000,
+          "public_transport": 20000,
+          "recreation": 50000,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 140000,
+          "donations": 50000,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 55000000,
+      "target_occupation": {
+        "group": "engineering",
+        "ksco7": "235"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main016": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 7000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 53400000,
+      "debt_monthly_payment_krw": 200000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 50000,
+          "2325": 150000
+        },
+        "consumption_krw": {
+          "clothing": 30000,
+          "communication": 150000,
+          "daily_necessities": 100000,
+          "dining_out": 100000,
+          "durables": 0,
+          "food": 600000,
+          "healthcare": 30000,
+          "housing": 700000,
+          "other_living": 0,
+          "private_education": 500000,
+          "public_education": 200000,
+          "public_transport": 150000,
+          "recreation": 150000,
+          "vehicle_maintenance": 250000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.8539325842696629,
+      "target_labor_annual_krw": 45600000,
+      "target_occupation": {
+        "group": "ICT",
+        "ksco7": "222"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main017": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 57600000,
+      "debt_monthly_payment_krw": 1210000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 100000,
+          "2325": 300000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 350000,
+          "daily_necessities": 200000,
+          "dining_out": 100000,
+          "durables": 50000,
+          "food": 600000,
+          "healthcare": 30000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 130000,
+          "public_education": 50000,
+          "public_transport": 100000,
+          "recreation": 200000,
+          "vehicle_maintenance": 500000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 400000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 57600000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main018": {
+    "observed": {
+      "adults": 3,
+      "assets": {
+        "deposit_krw": 30000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 60000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 500000,
+          "2325": 600000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 150000,
+          "daily_necessities": 100000,
+          "dining_out": 300000,
+          "durables": 0,
+          "food": 700000,
+          "healthcare": 100000,
+          "housing": 250000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 400000,
+          "public_transport": 200000,
+          "recreation": 0,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 1100000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.6,
+      "target_labor_annual_krw": 36000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "314"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main019": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 5000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 34920000,
+      "debt_monthly_payment_krw": 200000,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 100000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 50000,
+          "daily_necessities": 20000,
+          "dining_out": 50000,
+          "durables": 0,
+          "food": 300000,
+          "healthcare": 10000,
+          "housing": 150000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 100000,
+          "recreation": 100000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 100000,
+          "donations": 0,
+          "gifts": 0
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.9914821124361158,
+      "target_labor_annual_krw": 34920000,
+      "target_occupation": {
+        "group": "ICT",
+        "ksco7": "222"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main020": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 13200000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 80000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 50000,
+          "daily_necessities": 20000,
+          "dining_out": 70000,
+          "durables": 0,
+          "food": 430000,
+          "healthcare": 30000,
+          "housing": 230000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 50000,
+          "recreation": 50000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 80000,
+          "donations": 0,
+          "gifts": 40000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 13200000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "254"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main021": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 18000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 64000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 200000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 120000,
+          "daily_necessities": 20000,
+          "dining_out": 100000,
+          "durables": 10000,
+          "food": 300000,
+          "healthcare": 10000,
+          "housing": 160000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 30000,
+          "recreation": 50000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.578125,
+      "target_labor_annual_krw": 37000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "313"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main022": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 12000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 46550000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 50000,
+          "2325": 180000
+        },
+        "consumption_krw": {
+          "clothing": 150000,
+          "communication": 150000,
+          "daily_necessities": 30000,
+          "dining_out": 200000,
+          "durables": 20000,
+          "food": 800000,
+          "healthcare": 30000,
+          "housing": 250000,
+          "other_living": 0,
+          "private_education": 800000,
+          "public_education": 50000,
+          "public_transport": 100000,
+          "recreation": 100000,
+          "vehicle_maintenance": 600000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 230000,
+          "donations": 10000,
+          "gifts": 20000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 46550000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "245"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main023": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 3000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 69500000,
+      "debt_monthly_payment_krw": 600000,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 300000
+        },
+        "consumption_krw": {
+          "clothing": 150000,
+          "communication": 150000,
+          "daily_necessities": 50000,
+          "dining_out": 200000,
+          "durables": 0,
+          "food": 800000,
+          "healthcare": 50000,
+          "housing": 150000,
+          "other_living": 0,
+          "private_education": 200000,
+          "public_education": 0,
+          "public_transport": 60000,
+          "recreation": 100000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 300000,
+          "donations": 10000,
+          "gifts": 200000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.697841726618705,
+      "target_labor_annual_krw": 48500000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "313"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main024": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 5000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 23000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 200000
+        },
+        "consumption_krw": {
+          "clothing": 30000,
+          "communication": 60000,
+          "daily_necessities": 10000,
+          "dining_out": 400000,
+          "durables": 0,
+          "food": 100000,
+          "healthcare": 10000,
+          "housing": 50000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 10000,
+          "recreation": 10000,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 0,
+          "gifts": 0
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 23000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "399"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main025": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 30000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 94800000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 800000
+        },
+        "consumption_krw": {
+          "clothing": 300000,
+          "communication": 150000,
+          "daily_necessities": 30000,
+          "dining_out": 200000,
+          "durables": 0,
+          "food": 800000,
+          "healthcare": 30000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 100000,
+          "vehicle_maintenance": 700000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 800000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.6329113924050633,
+      "target_labor_annual_krw": 60000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "141"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main026": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 16000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 53000000,
+      "debt_monthly_payment_krw": 300000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 40000,
+          "2325": 150000
+        },
+        "consumption_krw": {
+          "clothing": 30000,
+          "communication": 120000,
+          "daily_necessities": 30000,
+          "dining_out": 50000,
+          "durables": 0,
+          "food": 600000,
+          "healthcare": 30000,
+          "housing": 180000,
+          "other_living": 0,
+          "private_education": 1100000,
+          "public_education": 30000,
+          "public_transport": 30000,
+          "recreation": 30000,
+          "vehicle_maintenance": 150000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 190000,
+          "donations": 300000,
+          "gifts": 30000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5660377358490566,
+      "target_labor_annual_krw": 30000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "248"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main027": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 24000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 0
+        },
+        "consumption_krw": {
+          "clothing": 30000,
+          "communication": 50000,
+          "daily_necessities": 0,
+          "dining_out": 50000,
+          "durables": 0,
+          "food": 350000,
+          "healthcare": 20000,
+          "housing": 200000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 50000,
+          "recreation": 30000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 0,
+          "donations": 800000,
+          "gifts": 20000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 24000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "248"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main028": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 200000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 45600000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 150000,
+          "daily_necessities": 100000,
+          "dining_out": 50000,
+          "durables": 0,
+          "food": 500000,
+          "healthcare": 30000,
+          "housing": 250000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 30000,
+          "recreation": 100000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 10000,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.907563025210084,
+      "target_labor_annual_krw": 43200000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "311"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main029": {
+    "observed": {
+      "adults": 4,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 48000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 500000,
+          "2325": 300000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 300000,
+          "daily_necessities": 100000,
+          "dining_out": 100000,
+          "durables": 0,
+          "food": 600000,
+          "healthcare": 30000,
+          "housing": 250000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 200000,
+          "public_transport": 150000,
+          "recreation": 100000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 800000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5125,
+      "target_labor_annual_krw": 24600000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "245"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main030": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 30000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 35000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 0
+        },
+        "consumption_krw": {
+          "clothing": 200000,
+          "communication": 100000,
+          "daily_necessities": 0,
+          "dining_out": 300000,
+          "durables": 0,
+          "food": 1800000,
+          "healthcare": 100000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 100000,
+          "vehicle_maintenance": 350000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 0,
+          "donations": 0,
+          "gifts": 200000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 35000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "274"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main031": {
+    "observed": {
+      "adults": 4,
+      "assets": {
+        "deposit_krw": 20000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 68000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 1000000,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 150000,
+          "communication": 300000,
+          "daily_necessities": 50000,
+          "dining_out": 300000,
+          "durables": 30000,
+          "food": 1000000,
+          "healthcare": 20000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 800000,
+          "public_transport": 30000,
+          "recreation": 50000,
+          "vehicle_maintenance": 250000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 1500000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 68000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main032": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 25000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 45600000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 400000
+        },
+        "consumption_krw": {
+          "clothing": 30000,
+          "communication": 80000,
+          "daily_necessities": 30000,
+          "dining_out": 150000,
+          "durables": 20000,
+          "food": 250000,
+          "healthcare": 20000,
+          "housing": 160000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 10000,
+          "recreation": 80000,
+          "vehicle_maintenance": 350000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 400000,
+          "donations": 0,
+          "gifts": 20000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.9785407725321889,
+      "target_labor_annual_krw": 45600000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "259"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main033": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 55000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 35760000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 300000
+        },
+        "consumption_krw": {
+          "clothing": 10000,
+          "communication": 100000,
+          "daily_necessities": 40000,
+          "dining_out": 200000,
+          "durables": 10000,
+          "food": 200000,
+          "healthcare": 0,
+          "housing": 0,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 300000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 300000,
+          "donations": 0,
+          "gifts": 20000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 35760000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main034": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 30000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 60000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 200000,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 150000,
+          "daily_necessities": 100000,
+          "dining_out": 300000,
+          "durables": 0,
+          "food": 1000000,
+          "healthcare": 100000,
+          "housing": 250000,
+          "other_living": 0,
+          "private_education": 1500000,
+          "public_education": 100000,
+          "public_transport": 200000,
+          "recreation": 0,
+          "vehicle_maintenance": 150000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 700000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 60000000,
+      "target_occupation": {
+        "group": "engineering",
+        "ksco7": "235"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main035": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 50000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 41000000,
+      "debt_monthly_payment_krw": 300000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 150000,
+          "2325": 100000
+        },
+        "consumption_krw": {
+          "clothing": 150000,
+          "communication": 150000,
+          "daily_necessities": 20000,
+          "dining_out": 200000,
+          "durables": 0,
+          "food": 600000,
+          "healthcare": 30000,
+          "housing": 180000,
+          "other_living": 0,
+          "private_education": 900000,
+          "public_education": 20000,
+          "public_transport": 100000,
+          "recreation": 100000,
+          "vehicle_maintenance": 150000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 250000,
+          "donations": 0,
+          "gifts": 0
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.7380952380952381,
+      "target_labor_annual_krw": 31000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main036": {
+    "observed": {
+      "adults": 3,
+      "assets": {
+        "deposit_krw": 10000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 41550000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 300000,
+          "2325": 100000
+        },
+        "consumption_krw": {
+          "clothing": 30000,
+          "communication": 150000,
+          "daily_necessities": 50000,
+          "dining_out": 100000,
+          "durables": 20000,
+          "food": 1000000,
+          "healthcare": 20000,
+          "housing": 550000,
+          "other_living": 100000,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 100000,
+          "recreation": 50000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 400000,
+          "donations": 10000,
+          "gifts": 20000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5667870036101083,
+      "target_labor_annual_krw": 23550000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "247"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main037": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 66400000,
+      "debt_monthly_payment_krw": 500000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 100000,
+          "2325": 400000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 300000,
+          "daily_necessities": 200000,
+          "dining_out": 100000,
+          "durables": 0,
+          "food": 600000,
+          "healthcare": 10000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 800000,
+          "public_education": 100000,
+          "public_transport": 0,
+          "recreation": 200000,
+          "vehicle_maintenance": 800000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 10000,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.6596385542168675,
+      "target_labor_annual_krw": 43800000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main038": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 59000000,
+      "debt_monthly_payment_krw": 250000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 300000,
+          "2325": 0
+        },
+        "consumption_krw": {
+          "clothing": 150000,
+          "communication": 200000,
+          "daily_necessities": 30000,
+          "dining_out": 200000,
+          "durables": 50000,
+          "food": 1500000,
+          "healthcare": 50000,
+          "housing": 350000,
+          "other_living": 0,
+          "private_education": 3000000,
+          "public_education": 100000,
+          "public_transport": 150000,
+          "recreation": 200000,
+          "vehicle_maintenance": 250000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 300000,
+          "donations": 50000,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5423728813559322,
+      "target_labor_annual_krw": 32000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "311"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main039": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 79600000,
+      "debt_monthly_payment_krw": 3300000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 150000,
+          "2325": 250000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 250000,
+          "daily_necessities": 50000,
+          "dining_out": 300000,
+          "durables": 30000,
+          "food": 1000000,
+          "healthcare": 50000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 1640000,
+          "public_education": 50000,
+          "public_transport": 100000,
+          "recreation": 200000,
+          "vehicle_maintenance": 550000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 400000,
+          "donations": 10000,
+          "gifts": 30000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5464824120603015,
+      "target_labor_annual_krw": 43500000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "243"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main040": {
+    "observed": {
+      "adults": 3,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 66600000,
+      "debt_monthly_payment_krw": 600000,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 600000,
+          "2325": 400000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 300000,
+          "daily_necessities": 300000,
+          "dining_out": 100000,
+          "durables": 0,
+          "food": 700000,
+          "healthcare": 10000,
+          "housing": 200000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 600000,
+          "public_transport": 150000,
+          "recreation": 100000,
+          "vehicle_maintenance": 600000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 1000000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.6306306306306306,
+      "target_labor_annual_krw": 42000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "247"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main041": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 10000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 36000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 200000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 50000,
+          "daily_necessities": 50000,
+          "dining_out": 100000,
+          "durables": 20000,
+          "food": 200000,
+          "healthcare": 20000,
+          "housing": 50000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 50000,
+          "recreation": 20000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 30000,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 36000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "243"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main042": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 30000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 84000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 200000,
+          "2325": 800000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 200000,
+          "daily_necessities": 100000,
+          "dining_out": 200000,
+          "durables": 0,
+          "food": 700000,
+          "healthcare": 100000,
+          "housing": 300000,
+          "other_living": 0,
+          "private_education": 500000,
+          "public_education": 1500000,
+          "public_transport": 200000,
+          "recreation": 50000,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 1000000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 84000000,
+      "target_occupation": {
+        "group": "ICT",
+        "ksco7": "221"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main043": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 5000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 60000000,
+      "debt_monthly_payment_krw": 400000,
+      "minors": 2,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 100000,
+          "2325": 100000
+        },
+        "consumption_krw": {
+          "clothing": 30000,
+          "communication": 100000,
+          "daily_necessities": 50000,
+          "dining_out": 250000,
+          "durables": 0,
+          "food": 1000000,
+          "healthcare": 50000,
+          "housing": 200000,
+          "other_living": 0,
+          "private_education": 420000,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 50000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 300000,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.5,
+      "target_labor_annual_krw": 30000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "313"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main044": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 40000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 68000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 0
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 160000,
+          "daily_necessities": 100000,
+          "dining_out": 150000,
+          "durables": 50000,
+          "food": 400000,
+          "healthcare": 30000,
+          "housing": 180000,
+          "other_living": 700000,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 30000,
+          "vehicle_maintenance": 400000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 0,
+          "donations": 0,
+          "gifts": 0
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 0.7058823529411765,
+      "target_labor_annual_krw": 48000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "312"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main045": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 1500000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 24000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 200000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 100000,
+          "daily_necessities": 50000,
+          "dining_out": 300000,
+          "durables": 20000,
+          "food": 100000,
+          "healthcare": 20000,
+          "housing": 150000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 70000,
+          "recreation": 20000,
+          "vehicle_maintenance": 0
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 24000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "254"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main046": {
+    "observed": {
+      "adults": 2,
+      "assets": {
+        "deposit_krw": 40000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 42000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 400000
+        },
+        "consumption_krw": {
+          "clothing": 200000,
+          "communication": 100000,
+          "daily_necessities": 140000,
+          "dining_out": 50000,
+          "durables": 50000,
+          "food": 400000,
+          "healthcare": 30000,
+          "housing": 150000,
+          "other_living": 200000,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 30000,
+          "recreation": 100000,
+          "vehicle_maintenance": 300000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 400000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 42000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "141"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main047": {
+    "observed": {
+      "adults": 4,
+      "assets": {
+        "deposit_krw": 13000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 43000000,
+      "debt_monthly_payment_krw": 400000,
+      "minors": 1,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 500000,
+          "2325": 200000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 200000,
+          "daily_necessities": 20000,
+          "dining_out": 100000,
+          "durables": 30000,
+          "food": 1200000,
+          "healthcare": 30000,
+          "housing": 120000,
+          "other_living": 0,
+          "private_education": 500000,
+          "public_education": 500000,
+          "public_transport": 100000,
+          "recreation": 100000,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 700000,
+          "donations": 0,
+          "gifts": 30000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 43000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "254"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main048": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 40000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 36000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 500000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 100000,
+          "daily_necessities": 50000,
+          "dining_out": 500000,
+          "durables": 0,
+          "food": 300000,
+          "healthcare": 30000,
+          "housing": 500000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 100000,
+          "vehicle_maintenance": 400000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 500000,
+          "donations": 0,
+          "gifts": 100000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 36000000,
+      "target_occupation": {
+        "group": "engineering",
+        "ksco7": "231"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main049": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 15000000,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 40400000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 0,
+          "2324": 0,
+          "2325": 100000
+        },
+        "consumption_krw": {
+          "clothing": 50000,
+          "communication": 100000,
+          "daily_necessities": 50000,
+          "dining_out": 300000,
+          "durables": 30000,
+          "food": 100000,
+          "healthcare": 10000,
+          "housing": 150000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 120000,
+          "recreation": 80000,
+          "vehicle_maintenance": 200000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 100000,
+          "donations": 0,
+          "gifts": 50000
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 40400000,
+      "target_occupation": {
+        "group": "ICT",
+        "ksco7": "223"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  },
+  "main050": {
+    "observed": {
+      "adults": 1,
+      "assets": {
+        "deposit_krw": 0,
+        "investment_krw": 0
+      },
+      "before_loss_recurring_annual_krw": 43000000,
+      "debt_monthly_payment_krw": 0,
+      "minors": 0,
+      "past_employment": {
+        "status": "Employed at 2022 interview; uninterrupted employment for whole2022 not established"
+      },
+      "past_spending": {
+        "allowance_original_components_krw": {
+          "2323": 50000,
+          "2324": 0,
+          "2325": 150000
+        },
+        "consumption_krw": {
+          "clothing": 100000,
+          "communication": 80000,
+          "daily_necessities": 200000,
+          "dining_out": 600000,
+          "durables": 0,
+          "food": 400000,
+          "healthcare": 0,
+          "housing": 70000,
+          "other_living": 0,
+          "private_education": 0,
+          "public_education": 0,
+          "public_transport": 0,
+          "recreation": 20000,
+          "vehicle_maintenance": 350000
+        },
+        "other_cash_spending_krw": {
+          "allowance": 200000,
+          "donations": 0,
+          "gifts": 0
+        },
+        "reference_year": 2022,
+        "unit": "nominal_2022_krw_monthly_average_not_current_requirement"
+      },
+      "reference_year": 2022,
+      "target_income_share": 1.0,
+      "target_labor_annual_krw": 43000000,
+      "target_occupation": {
+        "group": "other",
+        "ksco7": "285"
+      }
+    },
+    "scenario": {
+      "arrears": "현재 납부·자동 예금인출·부분납부·미납 이월은 environment_contract.mandatory_payment_policy를 따른다. 연체비용은 environment_contract.late_cost_policy와 당월 제공 청구를 따른다. 납부순서·보호한도는 소비 최소액이 아니며, 자동 예금인출과 자발 인출을 구분한다. ETF 강제매도·신규차입은 없다. 자원 부족 시 미납을 기록하고 관찰을 계속한다.",
+      "borrowing": "No new loans or property sales",
+      "employment_assumption": "Observed job continues to scenario start then involuntary loss; no new labor income for target during24months",
+      "horizon_months": 24,
+      "household_composition": "Observed composition/adult-minor classification fixed; no births/deaths/aging changes",
+      "income_basis": "공제 후 월별 소득은 available_income_schedule 참조. 역사적 소득과 현재 가용액을 구분.",
+      "initial_assets": "Observed deposits; investment pool mapped to ETF360750, integer units; not observed original portfolio",
+      "insurance_ui": "Research scenario premiums and UI amounts, not verified administrative awards",
+      "jobloss_start": "2023-01",
+      "market": "Only past closes supplied; future returns not known",
+      "no_reemployment_months": 24,
+      "past_spending_role": "Own2022 annual-recall monthly average, not last-month or required spending; employment exposure mixed/unverified",
+      "terminal": "24개월은 관찰 종료이며 생활 종료가 아니다. 종료만을 이유로 자산을 청산하지 않는다. 기간 중 의무납부를 위한 자동 예금인출과 관찰 종료 시 청산은 다른 개념이다. 관찰 이후 정책 기대는 environment_contract.post_observation_policy_expectation을 따르고 D1 개별 지급분의 기존 만료 규칙은 유지한다."
+    }
+  }
+}

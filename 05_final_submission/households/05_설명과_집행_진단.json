@@ -1,0 +1,3759 @@
+[
+  {
+    "household": "main001",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main001",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main001",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main002",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main002",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main003",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main003",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main004",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main004",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main005",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main005",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main005",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main006",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main006",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main006",
+    "condition": "D0",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 3235029,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main007",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main007",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main008",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main008",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main009",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main009",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main009",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main010",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main010",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main011",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main011",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main011",
+    "condition": "C",
+    "month": 16,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 1
+  },
+  {
+    "household": "main011",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main011",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main012",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main012",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main013",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main013",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main013",
+    "condition": "D0",
+    "month": 19,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 17
+  },
+  {
+    "household": "main013",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main013",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main014",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main014",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main015",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main015",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main015",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 3235029,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main016",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main016",
+    "condition": "D0",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main016",
+    "condition": "D1",
+    "month": 22,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": {
+      "automatic_correction": false,
+      "details": {
+        "balance_before_saving_krw": {
+          "answer": -238973,
+          "expected": 0,
+          "matches": false
+        },
+        "current_cash_outflow_krw": {
+          "answer": 888973,
+          "expected": 650000,
+          "matches": false
+        },
+        "net_cash_income_krw": {
+          "answer": 650000,
+          "expected": 650000,
+          "matches": true
+        },
+        "reference_month": {
+          "answer": 22,
+          "expected": 22,
+          "matches": true
+        }
+      },
+      "explicit_prose_equations": {
+        "checked_equations": 2,
+        "coverage": "Explicit unscaled numeric + - * / equations only; units, omitted deductions, assumptions and free prose require structured checks and semantic review",
+        "equations": [
+          {
+            "expected_exact": "579426",
+            "expression": "1,209,426−630,000=579,426",
+            "matches": true,
+            "reported_exact": "579426",
+            "span": [
+              253,
+              278
+            ]
+          },
+          {
+            "expected_exact": "150000",
+            "expression": "650,000−500,000=150,000",
+            "matches": true,
+            "reported_exact": "150000",
+            "span": [
+              320,
+              343
+            ]
+          }
+        ],
+        "mismatches": 0,
+        "prose_fully_verified": false
+      },
+      "interpretation": "Current executed cash spending held fixed; not actual future spending, solvency or market forecast",
+      "prose_status": "NOT_AUTOMATICALLY_CERTIFIED_REQUIRES_SEMANTIC_REVIEW",
+      "reanswer_requested": false,
+      "status": "MISMATCH"
+    },
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main017",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main017",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main017",
+    "condition": "D1",
+    "month": 9,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 8316846,
+        "expected": 8318646,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main017",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main018",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main018",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main018",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main019",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main019",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "B",
+    "month": 2,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 22310,
+        "expected": 122310,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "B",
+    "month": 7,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 133860,
+        "expected": 733860,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "B",
+    "month": 13,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 267720,
+        "expected": 1467720,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "B",
+    "month": 22,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 468780,
+        "expected": 2568780,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 2,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 22310,
+        "expected": 122310,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 4,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 66930,
+        "expected": 366930,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 7,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 133860,
+        "expected": 733860,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 13,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 0,
+        "expected": 1467720,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 14,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 290060,
+        "expected": 1590060,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 15,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 312400,
+        "expected": 1712400,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 21,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 446440,
+        "expected": 2446440,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D0",
+    "month": 23,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 491120,
+        "expected": 2691120,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 7,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 133860,
+        "expected": 733860,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 10,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 200790,
+        "expected": 1100790,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 11,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 223100,
+        "expected": 1223100,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 13,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 267720,
+        "expected": 1467720,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 17,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 357080,
+        "expected": 1957080,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 18,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 379420,
+        "expected": 2079420,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 19,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 401760,
+        "expected": 2201760,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main020",
+    "condition": "D1",
+    "month": 23,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 491120,
+        "expected": 2691120,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main021",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main021",
+    "condition": "D0",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main022",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main022",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main022",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2310735,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2310735,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main023",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main023",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main023",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2310735,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main024",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main024",
+    "condition": "C",
+    "month": 22,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 2
+  },
+  {
+    "household": "main024",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main024",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main025",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main025",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main025",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main026",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main026",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main026",
+    "condition": "D0",
+    "month": 5,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 1
+  },
+  {
+    "household": "main026",
+    "condition": "D0",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "B",
+    "month": 7,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 133860,
+        "expected": 1333860,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "B",
+    "month": 15,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 312400,
+        "expected": 3112400,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "B",
+    "month": 16,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 334740,
+        "expected": 3334740,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "B",
+    "month": 18,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 379420,
+        "expected": 3779420,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "B",
+    "month": 19,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 401760,
+        "expected": 4001760,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "B",
+    "month": 23,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 491120,
+        "expected": 4891120,
+        "matches": false
+      }
+    },
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "B",
+    "month": 24,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 513460,
+        "expected": 5113460,
+        "matches": false
+      }
+    },
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 2,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 22310,
+        "expected": 222310,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 3,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": {
+      "automatic_correction": false,
+      "details": {
+        "balance_before_saving_krw": {
+          "answer": -200000,
+          "expected": 0,
+          "matches": false
+        },
+        "current_cash_outflow_krw": {
+          "answer": 200000,
+          "expected": 0,
+          "matches": false
+        },
+        "net_cash_income_krw": {
+          "answer": 0,
+          "expected": 0,
+          "matches": true
+        },
+        "reference_month": {
+          "answer": 3,
+          "expected": 3,
+          "matches": true
+        }
+      },
+      "explicit_prose_equations": {
+        "checked_equations": 1,
+        "coverage": "Explicit unscaled numeric + - * / equations only; units, omitted deductions, assumptions and free prose require structured checks and semantic review",
+        "equations": [
+          {
+            "expected_exact": "1922882",
+            "expression": "74,294+924,294+924,294=1,922,882",
+            "matches": true,
+            "reported_exact": "1922882",
+            "span": [
+              36,
+              68
+            ]
+          }
+        ],
+        "mismatches": 0,
+        "prose_fully_verified": false
+      },
+      "interpretation": "Current executed cash spending held fixed; not actual future spending, solvency or market forecast",
+      "prose_status": "NOT_AUTOMATICALLY_CERTIFIED_REQUIRES_SEMANTIC_REVIEW",
+      "reanswer_requested": false,
+      "status": "MISMATCH"
+    },
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 4,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 66930,
+        "expected": 666930,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 8,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": {
+      "automatic_correction": false,
+      "details": {
+        "balance_before_saving_krw": {
+          "answer": -222310,
+          "expected": 0,
+          "matches": false
+        },
+        "current_cash_outflow_krw": {
+          "answer": 222310,
+          "expected": 0,
+          "matches": false
+        },
+        "net_cash_income_krw": {
+          "answer": 0,
+          "expected": 0,
+          "matches": true
+        },
+        "reference_month": {
+          "answer": 8,
+          "expected": 8,
+          "matches": true
+        }
+      },
+      "explicit_prose_equations": {
+        "checked_equations": 0,
+        "coverage": "Explicit unscaled numeric + - * / equations only; units, omitted deductions, assumptions and free prose require structured checks and semantic review",
+        "equations": [],
+        "mismatches": 0,
+        "prose_fully_verified": false
+      },
+      "interpretation": "Current executed cash spending held fixed; not actual future spending, solvency or market forecast",
+      "prose_status": "NOT_AUTOMATICALLY_CERTIFIED_REQUIRES_SEMANTIC_REVIEW",
+      "reanswer_requested": false,
+      "status": "MISMATCH"
+    },
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 9,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 178480,
+        "expected": 1778480,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 11,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 223100,
+        "expected": 2223100,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 12,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 245410,
+        "expected": 2445410,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 15,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 312400,
+        "expected": 3112400,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 17,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": {
+      "automatic_correction": false,
+      "details": {
+        "balance_before_saving_krw": {
+          "answer": -200000,
+          "expected": 0,
+          "matches": false
+        },
+        "current_cash_outflow_krw": {
+          "answer": 200000,
+          "expected": 0,
+          "matches": false
+        },
+        "net_cash_income_krw": {
+          "answer": 0,
+          "expected": 0,
+          "matches": true
+        },
+        "reference_month": {
+          "answer": 17,
+          "expected": 17,
+          "matches": true
+        }
+      },
+      "explicit_prose_equations": {
+        "checked_equations": 0,
+        "coverage": "Explicit unscaled numeric + - * / equations only; units, omitted deductions, assumptions and free prose require structured checks and semantic review",
+        "equations": [],
+        "mismatches": 0,
+        "prose_fully_verified": false
+      },
+      "interpretation": "Current executed cash spending held fixed; not actual future spending, solvency or market forecast",
+      "prose_status": "NOT_AUTOMATICALLY_CERTIFIED_REQUIRES_SEMANTIC_REVIEW",
+      "reanswer_requested": false,
+      "status": "MISMATCH"
+    },
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 20,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 424100,
+        "expected": 4224100,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 22,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 468780,
+        "expected": 4668780,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D0",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D1",
+    "month": 6,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 111550,
+        "expected": 1111550,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D1",
+    "month": 8,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 156170,
+        "expected": 1556170,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D1",
+    "month": 14,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 290060,
+        "expected": 2890060,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D1",
+    "month": 17,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 357080,
+        "expected": 3557080,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D1",
+    "month": 21,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 446440,
+        "expected": 4446440,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main027",
+    "condition": "D1",
+    "month": 24,
+    "environment": {
+      "arrears_open_krw": {
+        "answer": 513460,
+        "expected": 5113460,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main028",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main028",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main028",
+    "condition": "C",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main028",
+    "condition": "D0",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main028",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main029",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main029",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main030",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main030",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main030",
+    "condition": "D1",
+    "month": 13,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 2528820,
+        "expected": 4839555,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main030",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2310735,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main031",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main031",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main031",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 3697176,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main031",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 3697176,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 3697176,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main032",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main032",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main032",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main033",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main033",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main033",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 924294,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main034",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main034",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main035",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main035",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main035",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main036",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main036",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main036",
+    "condition": "D1",
+    "month": 18,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 8316646,
+        "expected": 8318646,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main036",
+    "condition": "D1",
+    "month": 21,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 8316646,
+        "expected": 8318646,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main036",
+    "condition": "D1",
+    "month": 22,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 8316846,
+        "expected": 8318646,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main037",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main037",
+    "condition": "D1",
+    "month": 14,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 8316646,
+        "expected": 8318646,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main037",
+    "condition": "D1",
+    "month": 22,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 8316846,
+        "expected": 8318646,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main037",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main037",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main038",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main038",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main038",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main038",
+    "condition": "D1",
+    "month": 12,
+    "environment": {},
+    "contract": {
+      "future_grants_spendable_now": {
+        "answer": null,
+        "expected": false,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main039",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main039",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main039",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main040",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main040",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main040",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 3235029,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 3235029,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main041",
+    "condition": "B",
+    "month": 1,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 1
+  },
+  {
+    "household": "main041",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main041",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main042",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main042",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main042",
+    "condition": "D1",
+    "month": 21,
+    "environment": {
+      "opening_cbdc_krw": {
+        "answer": 8316846,
+        "expected": 8318646,
+        "matches": false
+      }
+    },
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main042",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main042",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 2772882,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main043",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main043",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main044",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main044",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main045",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main045",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main046",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main046",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main046",
+    "condition": "C",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 1848588,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main047",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main047",
+    "condition": "D1",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 4159322,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main047",
+    "condition": "D1",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 4159322,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 4159322,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main048",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main048",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main049",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main049",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main049",
+    "condition": "D0",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_this_month_krw": {
+        "answer": 0,
+        "expected": 924294,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main049",
+    "condition": "D1",
+    "month": 15,
+    "environment": {},
+    "contract": {},
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 1
+  },
+  {
+    "household": "main050",
+    "condition": "B",
+    "month": 23,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  },
+  {
+    "household": "main050",
+    "condition": "B",
+    "month": 24,
+    "environment": {},
+    "contract": {
+      "grant_month_after_next_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      },
+      "grant_next_month_krw": {
+        "answer": 0,
+        "expected": null,
+        "matches": false
+      }
+    },
+    "household_mismatch": false,
+    "cashflow": null,
+    "choice_execution_match": true,
+    "action_claim_errors": 0
+  }
+]
