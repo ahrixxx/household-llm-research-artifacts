@@ -4,7 +4,7 @@
 
 ## 최종 제출 자료
 
-[⑥ UBI Lab · 인터랙티브 웹 대시보드](dashboard/index.html) · [시나리오 비교분석 보고서](05_final_submission/reports/scenario_comparison_report.pdf)
+[⑥ UBI Lab · 웹 대시보드 바로 열기](https://ahrixxx.github.io/household-llm-research-artifacts/) · [오프라인 HTML](dashboard/index.html) · [시나리오 비교분석 보고서](05_final_submission/reports/scenario_comparison_report.pdf)
 
 연구 저장소와 동일한 대시보드 원본입니다. index.html을 다운로드해 브라우저에서 여세요. 내부의 연구 저장소 링크는 접근 권한이 필요할 수 있습니다. 보고서는 위 PDF 링크에서 열 수 있습니다. 화면 조회와 두 테스트는 원본 실험 출력 없이 가능합니다.
 
